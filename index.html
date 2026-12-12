@@ -176,6 +176,8 @@ nav.open .i-close{display:block}
 .card .art svg{width:100%;height:100%;display:block}
 .card .body{padding:22px;display:flex;flex-direction:column;gap:12px;flex:1}
 .card h3{font-size:30px}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:3px;text-underline-offset:4px}
 .card p{margin:0;color:var(--mute)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
 .tags span{font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--soft);color:var(--ink)}
@@ -196,15 +198,15 @@ nav.open .i-close{display:block}
           <text x="24" y="40" font-size="13" font-weight="600" fill="var(--ink)">history</text>
         </svg></div>
         <div class="body">
-          <h3>Stock market prediction</h3>
-          <p>Time-series forecasting of stock prices with an LSTM network, learning from sequences of past closing prices to predict the next moves.</p>
-          <div class="tags"><span>Python</span><span>TensorFlow</span><span>scikit-learn</span><span>pandas</span></div>
+          <h3><a href="https://github.com/ArohiSrivastava1704/Stock-Market-Prediction">Stock market forecasting</a></h3>
+          <p>Forecasts 25 years of Infosys closing prices and compares ARIMA, SARIMA, Prophet and a stacked LSTM on the same held-out period. The LSTM won with the lowest RMSE and ships as a Streamlit app.</p>
+          <div class="tags"><span>TensorFlow</span><span>statsmodels</span><span>Prophet</span><span>Streamlit</span></div>
         </div>
       </article>
       <article class="card">
         <div class="art"><svg viewBox="0 0 320 200" aria-hidden="true" id="nn"></svg></div>
         <div class="body">
-          <h3>Fake Instagram profile detection</h3>
+          <h3><a href="https://github.com/ArohiSrivastava1704/Fake-Instagram-Profile-detection-using-ANN">Fake Instagram profile detection</a></h3>
           <p>An artificial neural network that classifies Instagram profiles as real or likely fake from key profile metrics, reaching about 93% accuracy after preprocessing, feature engineering and evaluation.</p>
           <div class="tags"><span>TensorFlow</span><span>Keras</span><span>scikit-learn</span><span>pandas</span><span>NumPy</span></div>
         </div>
@@ -212,9 +214,9 @@ nav.open .i-close{display:block}
       <article class="card">
         <div class="art"><svg viewBox="0 0 320 200" aria-hidden="true" id="km"></svg></div>
         <div class="body">
-          <h3>Customer segmentation</h3>
-          <p>KMeans clustering that groups customers by purchasing behaviour, so each segment can be understood and targeted on its own.</p>
-          <div class="tags"><span>scikit-learn</span><span>Matplotlib</span><span>Seaborn</span></div>
+          <h3><a href="https://github.com/ArohiSrivastava1704/Customer-Segmentation-using-Clustering">Clustering &amp; segmentation</a></h3>
+          <p>Groups countries by 14 development indicators, comparing K-Means (elbow method), hierarchical clustering and tuned DBSCAN by silhouette score. Includes a Streamlit app that clusters any uploaded CSV.</p>
+          <div class="tags"><span>scikit-learn</span><span>SciPy</span><span>Seaborn</span><span>Streamlit</span></div>
         </div>
       </article>
     </div>
